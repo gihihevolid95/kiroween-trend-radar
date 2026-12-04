@@ -1,0 +1,84 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{background:#0e1621;color:#e8eef4;font-family:'Segoe UI','Noto Sans CJK SC',sans-serif;margin:0;padding:32px 48px;}
+h1{font-size:22px;color:#f5a623;margin:0 0 6px;}
+.sub{color:#8a97a5;font-size:14px;margin-bottom:20px;}
+.msg{background:#182533;border-radius:12px;padding:22px 26px;max-width:1180px;line-height:1.65;font-size:16.5px;}
+.msg b{color:#fff;}
+.item{margin:12px 0;}
+.heat{color:#f5a623;font-weight:700;}
+.src{color:#7ee2a8;}
+a{color:#5aa9e6;text-decoration:none;word-break:break-all;font-size:13.5px;}
+pre{background:#111a26;border:1px solid #22344a;border-radius:10px;padding:18px 22px;font-size:14.5px;line-height:1.6;overflow:hidden;white-space:pre-wrap;}
+.cols{display:flex;gap:24px;align-items:flex-start;}
+.col{flex:1;min-width:0;}
+</style></head><body>
+<h1>仓库结构 · kiroween-trend-radar</h1>
+<div class="sub">规格驱动：.kiro/ 里是需求、设计与任务清单；src/ 是纯标准库 Python 实现</div>
+<div class="cols"><div class="col"><pre>./src/trendradar/__init__.py
+./src/trendradar/feeds.py
+./src/trendradar/collector.py
+./src/trendradar/processor.py
+./src/trendradar/summarize.py
+./src/trendradar/notify.py
+./src/trendradar/pipeline.py
+./web/data.json
+./web/data.js
+./web/index.html
+./web/style.css
+./web/app.js
+./.kiro/specs/trend-radar/design.md
+./.kiro/specs/trend-radar/requirements.md
+./.kiro/specs/trend-radar/tasks.md
+./.kiro/steering/product.md
+./run.py
+./.gitignore
+./LICENSE
+./README.md
+./SUBMISSION.md</pre></div>
+<div class="col"><pre># Personal Global Trend Radar
+
+**A Frankenstein of public news feeds, a text-processing pipeline, a static
+dashboard and a Telegram bot — stitched into one working trend radar for a
+solo content creator.**
+
+It ingests 9 public RSS/Atom sources (BBC World, BBC中文, The New York Times,
+NPR, The Guardian, Al Jazeera, Google News, Lianhe Zaobao 联合早报, Hacker
+News), deduplicates and clusters reports of the same story, ranks them with a
+transparent composite heat index, summarises them in Chinese, renders a dark
+terminal-style dashboard, and pushes a daily digest to Telegram.
+
+&gt; 中文简介：个人全球热点雷达。聚合 9 个公开新闻 RSS 源，去重聚类后按公开公式
+&gt; 计算热度，生成中文摘要，输出深色终端风看板，并通过 Telegram 机器人推送
+&gt; 每日热点摘要。全部真实采集，无模拟数据，无第三方依赖。
+
+## Why &quot;Frankenstein&quot;
+
+Four unrelated parts, one creature:
+
+| Part | What it is | Origin |
+|------|-----------|--------|
+| Ingestion | RSS/Atom collector → SQLite | new, stdlib-only |
+| Brain | dedup + clustering + heat ranking + summariser | new |
+| Face | static dashboard (dark terminal UI, zh-CN) | evolved from an earlier static &quot;GLOBAL TREND RADAR&quot; board that only had mock data — now fed 100% real data |
+| Voice | Telegram daily digest | reuses an existing self-hosted Telegram bot connector |
+
+## Honesty rules (baked into the code and UI)
+
+- **Real data only.** The dashboard renders the pipeline&#x27;s generated export;
+  there is no mock dataset in the repo. If a feed dies, the board shows less.
+- **Heat is an editorial composite index**, not views/likes (RSS carries no
+  engagement metrics). Formula: `100 × (0.50·coverage + 0.20·size +
+  0.30·recency-decay)`, also printed in the dashboard footer.
+- **Google Trends**, when integrated later, stays an independent
+  search-trend source and is never averaged with social engagement.
+- **Finance heat ≠ investment advice** — the disclaimer ships in the UI and
+  in every Telegram digest.
+- **Summaries are labelled** by mode: `llm` or `extractive`.
+
+## Quick start
+
+Requires Python 3.10+. **Zero third-party dependencies.**
+
+```bash
+# 1) collect + process + export dashboard data</pre></div></div>
+</body></html>

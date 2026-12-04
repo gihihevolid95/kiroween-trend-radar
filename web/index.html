@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球热点雷达 · GLOBAL TREND RADAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◉</span>
+    <div>
+      <h1>全球热点雷达 <span class="en">GLOBAL TREND RADAR</span></h1>
+      <p class="sub" id="meta-line">数据加载中…</p>
+    </div>
+  </div>
+  <div class="chips" id="stat-chips"></div>
+</header>
+
+<nav class="tabs">
+  <a href="#/rank" data-view="rank">热点排行</a>
+  <a href="#/spread" data-view="spread">跨源传播</a>
+  <a href="#/trend" data-view="trend">趋势与来源</a>
+</nav>
+
+<main>
+  <section id="view-rank" class="view"></section>
+  <section id="view-spread" class="view"></section>
+  <section id="view-trend" class="view"></section>
+</main>
+
+<footer>
+  <p>热度指数 = 0.50×多源覆盖 + 0.20×簇内条数 + 0.30×时效衰减（公式公开，见仓库 design.md）。RSS 源不提供播放/点赞数据，本指数为编辑综合指数，不与平台互动量混比。</p>
+  <p>Google Trends 为独立的搜索趋势源，其数据不与社交平台互动量直接比较（本版以 RSS 新闻源为主，Trends 区后续独立接入）。财经相关热度不等于投资价值，本站不提供任何买卖建议。</p>
+  <p id="src-line"></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

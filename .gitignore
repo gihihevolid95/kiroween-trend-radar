@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.db
+web/data.js
+web/data.json
+.venv/
+.DS_Store
