@@ -82,8 +82,8 @@ Bot API, Kiro (spec-driven development).
 
 ## Links (fill in at submission)
 
-- GitHub repo (public, MIT, `/.kiro` at root): [TODO: repo URL]
-- Try it / app link: [TODO: repo URL — clone & `python3 run.py`, then open
+- GitHub repo (public, MIT, `/.kiro` at root): https://github.com/gihihevolid95/kiroween-trend-radar
+- Try it / app link: https://github.com/gihihevolid95/kiroween-trend-radar — clone & `python3 run.py`, then open
   `web/index.html`; screenshots in `demo/`]
 - Demo video (< 3 min, public on YouTube): [TODO: video URL]
 
