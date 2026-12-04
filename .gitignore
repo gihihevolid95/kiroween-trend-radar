@@ -5,3 +5,5 @@ web/data.js
 web/data.json
 .venv/
 .DS_Store
+demo/rec/
+demo/parts/
