@@ -33,7 +33,7 @@
       仍未能验证；不要在未获批准的情况下改装下载。
 - [x] **演示视频**（2026-12-04 09:12 完成 demo/demo-video.mp4，2 分 23 秒，中文旁白）：按 `demo/video-script.md` 录屏 + 旁白，< 3 分钟，传 YouTube 设公开。
       上传处理可能要几小时，12 月 4 日上午前传完最稳。
-- [ ] **GitHub 公开仓**：本地已 `git init`、文件已暂存（`git status` 显示待提交），
+- [x] **GitHub 公开仓**（2026-12-04 已发布 https://github.com/gihihevolid95/kiroween-trend-radar ，PUBLIC）：本地已 `git init`、文件已暂存（`git status` 显示待提交），
       尚无任何提交。需建公开仓、提交并推送；可能要用户一次授权。
 - [ ] **Devpost 提交表**：填应用链接、类别 Frankenstein、如何使用 Kiro；
       文案已预写在 `SUBMISSION.md`，只差 GitHub 与 YouTube 链接占位。提交前用户过一眼。
